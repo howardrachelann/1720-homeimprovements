@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator | Project Depot</title>
+
+  <!-- STYLESHEETS -->
+  <link rel="stylesheet" href="styles/normalize.css" />
+  <link rel="stylesheet" href="styles/small.css" />
+  <link rel="stylesheet" href="styles/larger.css" />
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+
+  <!-- OPEN GRAPH TAGS -->
+  <meta property="og:title" content="Project Depot" />
+  <meta property="og:description" content="Calculate paint and carpet supplies for your room with Project Depot." />
+  <meta property="og:image" content="https://howardrachelann.github.io/1720-homeimprovements/images/opengraph.jpg" />
+  <meta property="og:url" content="https://howardrachelann.github.io/1720-homeimprovements/" />
+  <meta property="og:logo" content="https://howardrachelann.github.io/1720-homeimprovements/images/logo.svg" />
+  <meta property="og:type" content="website" />
+
+  <!-- FAV ICON LINKS-->
+  <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Project Depot" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <!-- SCRIPTS -->
+  <script src="scripts/year.js" defer></script>
+  <script src="scripts/calculator.js" defer></script>
+
+</head>
+
+<body>
+  <header>
+    <img src="images/logo.svg" alt="Site Logo" width="60" height="60" loading="lazy" />
+    <span>Project Depot</span>
+
+  </header>
+
+  <nav id="navbar">
+    <ul>
+      <li>
+        <a href="#">
+          <img src="images/nav-supplies.svg" alt="">
+          <div>Supplies</div>
+        </a>
+      </li>
+      <li class="active">
+        <a href="index.html">
+          <img src="images/nav-calculator.svg" alt="calculator">
+          <div>Calculator</div>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <img src="images/nav-color.svg" alt="">
+          <div>Find Colors</div>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <img src="images/nav-pros.svg" alt="">
+          <div>For Pros</div>
+        </a>
+      </li>
+    </ul>
+  </nav>
+  <main>
+    <h1>Supply Calculator</h1>
+    <img class="hero" src="images/heroimage.jpg" alt="Paint supplies, carpet and a measuring tape">
+    <div id="signup" class="signup">
+      <form>
+        <label>
+          Room Width <input type="number" id="width" class="input" placeholder="feet" required>
+        </label>
+        <label>
+          Room Depth <input type="number" id="depth" class="input" placeholder="feet" required>
+        </label>
+        <label>
+          Wall Height <input type="number" id="height" class="input" placeholder="feet" required>
+        </label>
+
+        <label>Paint Quality
+          <select id="quality" required>
+            <option value="" disabled selected>Select an Option</option>
+            <option value="450">Designer Grade – One Coat (450 sq ft/gallon)</option>
+            <option value="375">Everyday Interior (375 sq ft/gallon)</option>
+            <option value="300">Budget Basic (300 sq ft/gallon)</option>
+          </select>
+        </label>
+        <input class="button" type="button" value="Calculate Supplies">
+      </form>
+    </div>
+
+    <div id="display" class="display">
+      <div></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="social">
+      <a href="https://github.com" target="_blank"><img src="images/icon-github-2.svg" alt="GitHub Icon"
+          width="16" height="16" /></a>
+
+      <a href="https://www.linkedin.com/feed/" target="_blank"><img src="images/icon-linkedin-2.svg"
+          alt="Linked In Icon" width="16" height="16" /></a>
+
+      <a href="https://www.youtube.com" target="_blank"><img src="images/icon-youtube-2.svg" alt="Youtube Icon"
+          width="16" height="16" /></a>
+
+      <a href="https://www.facebook.com" target="_blank"><img
+          src="images/icon-facebook-2.svg" alt="Facebook Icon" width="16" height="16" /></a>
+    </div>
+    <p>
+      &copy; <span id="currentyear"></span> &bull; Rachel Howard &bull; DWDD1720
+    </p>
+  </footer>
+</body>
+
+</html>
